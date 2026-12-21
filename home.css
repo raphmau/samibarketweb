@@ -44,3 +44,5 @@ h1{line-height:1.05}h1 em,h2 em{font-style:normal}.hero-sami{z-index:2}.hero-han
 @media(max-width:700px){.sky-orb{inset:10px -10px 85px 25px}.field-patch{width:400px;height:136px;left:-3%;bottom:-13px}}
 
 .site-footer .legal a{text-decoration:underline;text-underline-offset:3px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:16px}
+.card-content .button{margin-top:22px}
