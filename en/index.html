@@ -26,7 +26,7 @@ Les fichiers du badge officiel et du QR code ainsi que leurs alt restent à four
 </main><footer class="site-footer section-width"><div><a class="footer-brand" href="/en/">SAMI BARKET <span aria-hidden="true">✳</span></a></div><div class="footer-links"><a href="/en/support/">Support</a><a href="/privacy/">Privacy</a></div><p class="legal">© 2026 <a href="https://raphmau.ch" target="_blank" rel="noopener">RAPHMAU</a></p></footer>
 <script>
 (function(){var f=document.querySelector('.clip'),m=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)');if(!f||!m||m.matches||!('IntersectionObserver' in window))return;var v=f.querySelector('video'),i=f.querySelector('.phone img'),b=f.querySelector('.clip-toggle'),d=b.dataset,s=false;
-function go(){var p=v.play();if(p&&p.catch)p.catch(function(){s=true;lab()})}
+function go(){var p=v.play();if(p&&p.catch)p.catch(function(e){if(e&&e.name==='AbortError')return;s=true;lab()})}
 function lab(){b.textContent=s?d.play:d.pause}
 v.hidden=false;i.hidden=true;b.hidden=false;lab();
 new IntersectionObserver(function(e){if(e[0].isIntersecting&&!s)go();else v.pause()},{threshold:.25}).observe(v);
