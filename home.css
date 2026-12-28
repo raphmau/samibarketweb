@@ -55,9 +55,9 @@ h1{line-height:1.05}h1 em,h2 em{font-style:normal}.hero-sami{z-index:2}.hero-han
 @media(max-width:700px){.hero-visual{min-height:0;padding:30px 0 10px}.hero-blob{width:min(100%,380px)}.hero-visual .phone{width:220px}}
 .hero-visual{padding-top:40px}
 .hero-visual .clip{z-index:1}
-.hv-logo{position:absolute;width:300px;left:-10px;top:30px;transform:rotate(-32deg);z-index:4}
+.hv-logo{position:absolute;width:300px;left:-20px;top:0;transform:rotate(-7deg);z-index:4}
 .hv-balloon{position:absolute;width:110px;right:45px;top:110px;transform:rotate(8deg);z-index:3}
 .hv-sami{position:absolute;height:290px;width:auto;left:-40px;bottom:90px;transform:rotate(-7deg);filter:drop-shadow(0 15px 0 #2323230D);z-index:2}
 .hv-hand{z-index:5;filter:none;pointer-events:none}
-@media(max-width:1050px){.hv-logo{width:240px;left:-25px;top:35px}.hv-balloon{width:85px;right:20px;top:110px}.hv-sami{height:230px;left:-30px;bottom:90px}}
-@media(max-width:700px){.hero-visual{padding-top:50px}.hv-logo{width:200px;left:-25px;top:40px}.hv-balloon{width:72px;right:12px;top:110px}.hv-sami{height:190px;left:-15px;bottom:85px}}
+@media(max-width:1050px){.hv-logo{width:240px;left:-20px}.hv-balloon{width:85px;right:20px;top:110px}.hv-sami{height:230px;left:-30px;bottom:90px}}
+@media(max-width:700px){.hero-visual{padding-top:50px}.hv-logo{width:200px;left:-10px;top:0}.hv-balloon{width:72px;right:12px;top:110px}.hv-sami{height:190px;left:-15px;bottom:85px}}
