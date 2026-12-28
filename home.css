@@ -61,3 +61,4 @@ h1{line-height:1.05}h1 em,h2 em{font-style:normal}.hero-sami{z-index:2}.hero-han
 .hv-hand{z-index:5;filter:none;pointer-events:none}
 @media(max-width:1050px){.hv-logo{width:240px;left:-20px}.hv-balloon{width:85px;right:20px;top:110px}.hv-sami{height:230px;left:-30px;bottom:90px}}
 @media(max-width:700px){.hero-visual{padding-top:50px}.hv-logo{width:200px;left:-10px;top:0}.hv-balloon{width:72px;right:12px;top:110px}.hv-sami{height:190px;left:-15px;bottom:85px}}
+@media(max-width:700px){.hero-visual{order:-1;padding-top:30px;margin-bottom:24px}}
