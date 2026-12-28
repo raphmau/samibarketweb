@@ -48,3 +48,9 @@ h1{line-height:1.05}h1 em,h2 em{font-style:normal}.hero-sami{z-index:2}.hero-han
 .card-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:22px}.hero-actions{align-items:center}.store-badge-link{display:inline-flex;border-radius:8px}.store-badge-link img{width:168px;height:auto}.store-badge-link:focus-visible{outline:3px solid #187A83;outline-offset:4px}
 .clip [hidden]{display:none}.phone video{display:block;width:100%;height:auto;border-radius:25px;background:#232323}.clip-toggle{display:flex;align-items:center;justify-content:center;width:fit-content;min-height:44px;margin:18px auto 0;padding:0 18px;border:1px solid var(--line);border-radius:22px;background:#FFFFFF;color:var(--ink);font:700 12px/1 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;cursor:pointer;transform:rotate(5deg)}.clip-toggle:hover{border-color:var(--ink)}.clip-toggle:focus-visible{outline:3px solid #187A83;outline-offset:4px}
 @media(max-width:700px){.phone video{border-radius:22px}}
+.hero-visual{position:relative;display:grid;place-items:center;min-height:620px}
+.hero-blob{position:absolute;width:min(100%,540px);aspect-ratio:1;background:#70B9EA;border-radius:50% 46% 42% 50%;transform:rotate(-9deg)}
+.hero-visual .phone{width:280px}
+.how .hero-art{width:100%;max-width:560px;justify-self:center}
+@media(max-width:1050px){.hero-visual{min-height:560px}.hero-visual .phone{width:240px}}
+@media(max-width:700px){.hero-visual{min-height:0;padding:30px 0 10px}.hero-blob{width:min(100%,380px)}.hero-visual .phone{width:220px}}
